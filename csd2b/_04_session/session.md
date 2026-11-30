@@ -13,18 +13,20 @@
 
 * ### Melody
   * <u>**example: 1_melody**</u> --> class diagram laten maken
-  * preprocessor - macro, pragma once and define
+  * Preprocessor - macro, pragma once and define
   
 * ### Ui - generic strategy 
   * <u>**example: 2_ui_generic**</u>
-  * Hoe zou je dit als Utility class kunnen implementeren? 
+  * Hoe zou je dit als Utility class kunnen implementeren?
 
-* ### enum 
-  * <u>**example: 3_enum_choices**</u> With respect to main assignment; this is optional. 
+* ### Enum & namespaces  
+  * <u>**example: 3_enum_choices**</u> --> flow diagram laten maken  
+  * NOTE: With respect to the main assignment; usage of enum is optional. 
 
 * ### Introduction to Pointers
-  * <u>**example: 4_pointers_intro**</u> 
-  
+  * <u>**example: 4_pointers_intro**</u>: 
+    * 'normal', pass as pointer, pass by reference
+
 * ### Polymorphism
   * <u>**example: 5_polymorphism**</u>
-  * <u>**example: 6_dynamic_allocation**</u>
+  * Volgende stap is dynamic allocation, voor wie wil als er nog tijd is, kijk alvast naar <u>**_05_session/example: 6_dynamic_allocation**</u>
