@@ -67,9 +67,9 @@ namespace UIUtilities {
       if(userSelection == selectionOptions[i]) return i;
     }
     // NOTE: this code should never be reached --> throw error
-    std::cout << "ERROR • UIUtilities::retrieveUserSelection - "
+    std::cout << "ERROR - UIUtilities::retrieveUserSelection - "
               << "THIS SHOULD NEVER HAPPEN" << std::endl;
-    throw "ERROR • UIUtilities::retrieveUserSelection";
+    throw "ERROR - UIUtilities::retrieveUserSelection";
     return -1;
   }
 

@@ -4,6 +4,8 @@
 #include "note.h"
 
 #define NUM_NOTES 6
+#define DEBUG 1
+
 
 class Melody
 {
@@ -24,6 +26,7 @@ public:
 
 private:
   void updateCurrentNoteFrameDur();
+
   // Cmaj7 -  arpeggio, fixed for now, for the sake of the example
   Note melody[NUM_NOTES] = {
     Note(60, 1.0f), Note(64, 0.5f), Note(67, 0.25f),

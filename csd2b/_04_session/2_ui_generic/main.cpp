@@ -30,7 +30,7 @@ int retrieveUserSelection(std::string selectionOptions[], int numOptions)
 {
  std::string selection = "";
  while(true) {
-   // let user choose from the allowed options
+   // share allowed options with user and retrieve input
    selection = retrieveUserInput(selectionOptions, numOptions);
 
    // check if the selection is among the available option

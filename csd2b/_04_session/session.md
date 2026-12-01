@@ -17,7 +17,6 @@
   
 * ### Ui - generic strategy 
   * <u>**example: 2_ui_generic**</u>
-  * Hoe zou je dit als Utility class kunnen implementeren?
 
 * ### Enum & namespaces  
   * <u>**example: 3_enum_choices**</u> --> flow diagram laten maken  
@@ -26,7 +25,7 @@
 * ### Introduction to Pointers
   * <u>**example: 4_pointers_intro**</u>: 
     * 'normal', pass as pointer, pass by reference
-
+  * voor extra informatie, zie: https://dinkum.nl/software/cplusplus/doc/pointers/
 * ### Polymorphism
   * <u>**example: 5_polymorphism**</u>
   * Volgende stap is dynamic allocation, voor wie wil als er nog tijd is, kijk alvast naar <u>**_05_session/example: 6_dynamic_allocation**</u>
