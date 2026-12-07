@@ -10,17 +10,19 @@
 * ### Recap previous sessions
   - Slides *Sessie5_recap*
 
+* ### Polymorphism 
+  <u>Example: 1_polymorphism </u>
+  - Pointer of base class type & virtual methods.  
 
-* ### FM recap
-  <u>Example: ../_session4/extra_fm *</u>
-
-
-* ### Macro
-  <u>Example: 1_macro</u>
-
-
-* ### Dynamische allocatie met pointers 
+* ### Dynamische allocatie met pointers
   <u>Example: 2_polymorphism_dynamicAllocation</u>
+
+
+* ### Macro and static
+  <u>Example: 3_macro</u>
+  - Even aan de slag - bestudeer en test dit project:
+    - Compile verschillende onderdelen van dit programma, door macro's aan te passen. 
+    - De class Recap heeft een static field `objectCount` en method `printObjectCount`. Wat 'doet' het keyword 'static', mbt zowel fields als methods? Zie ook: https://en.cppreference.com/cpp/language/static
 
 
 * ### Eindopdracht verwachtingen presentatie
@@ -51,7 +53,11 @@
 * ### Trouble shooting?
   'Projecthulp'?
 
-* ### Bad practice examples
+
+* ### Bad practice examples (_Sessie 6 pas?_)
   _Mogelijk pas bekijken en bespreken tijdens sessie 6_ 
   <u>Example: 3_BadPracticeExamples</u>
   Samen / in duo's / individueel bekijken wat is er 'bad' in de voorbeelden? 
+
+* ### EXTRA - FM 
+  <u>Example: ../_session4/extra_fm *</u>

@@ -13,7 +13,7 @@
 
 * ### Melody
   * <u>**example: 1_melody**</u> --> class diagram laten maken
-  * Preprocessor - macro, pragma once and define
+  * Preprocessor - macro, pragma once and define (next session --> 2_macro)
   
 * ### Ui - generic strategy 
   * <u>**example: 2_ui_generic**</u>
