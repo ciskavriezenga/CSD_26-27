@@ -43,7 +43,7 @@ Note MelodyGenerator::getNextNote()
     int lowMidiNote = 52;
     int highMidiNote = 76;
     int randomRange = RAND_MAX / (highMidiNote - lowMidiNote);
-	int midiNoteNumber = rand() / randomRange;
+	int midiNoteNumber = rand() / randomRange + lowMidiNote;
 
     // random duration
     const int numQuarterNoteDurs = 5;
