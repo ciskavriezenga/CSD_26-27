@@ -26,3 +26,27 @@ MelodyGenerator -> "   Note   "
 MelodyPlayer -> [*] "   Note   "
 @enduml
 ```
+
+
+```mermaid 
+%%{init: {'flowchart': {'curve': 'stepAfter'}}}%%
+flowchart LR
+    MelodyGenerator[<b>MelodyGenerator</b>]
+    MelodyPlayer[<b>MelodyPlayer</b>]
+    Note["    <b>Note</b>    "]
+
+    MelodyGenerator --> |*| Note
+    MelodyPlayer -->|*| Note
+```
+
+``` mermaid
+classDiagram
+    direction LR
+    class MelodyGenerator
+    class MelodyPlayer
+    class Note["   Note   "]
+
+    MelodyGenerator --> "*" Note
+    MelodyPlayer --> "*" Note
+ 
+```
