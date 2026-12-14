@@ -1,10 +1,10 @@
 #include <iostream>
-#include "melody.h"
+#include "melodyPlayer.h"
 #include "melodyGenerator.h"
 
 int main()
 {
-    Melody melody;
+    MelodyPlayer melody;
     MelodyGenerator melodyGenerator;
 
     melodyGenerator.generateMelody(melody, 12);

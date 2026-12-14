@@ -1,21 +1,21 @@
-#include "melody.h"
+#include "melodyPlayer.h"
 
-Melody::Melody()
+MelodyPlayer::MelodyPlayer()
 {
 }
 
-Melody::~Melody()
+MelodyPlayer::~MelodyPlayer()
 {
 }
 
-void Melody::prepare(int samplerate)
+void MelodyPlayer::prepare(int samplerate)
 {
     quarterNoteFrameDur = 60.0f / bpm * samplerate;
     updateCurrentNoteFrameDur();
 }
 
 
-bool Melody::tick()
+bool MelodyPlayer::tick()
 {
     frameCount++;
 
@@ -42,13 +42,13 @@ bool Melody::tick()
  * NOTE - returning a copy of current note, for sake of simplicity,
  * instead, we could return a pointer to the current note.
  */
-Note Melody::getCurrentNote()
+Note MelodyPlayer::getCurrentNote()
 {
     return melody[noteIndex];
 }
 
 
-bool Melody::addNote(Note note)
+bool MelodyPlayer::addNote(Note note)
 {
     if (numNotes >= NUM_NOTES)
     {
@@ -58,7 +58,7 @@ bool Melody::addNote(Note note)
     return true;
 }
 
-void Melody::logMelody()
+void MelodyPlayer::logMelody()
 {
     for (int i = 0; i < numNotes; i++)
     {
@@ -69,7 +69,7 @@ void Melody::logMelody()
 }
 
 
-void Melody::updateCurrentNoteFrameDur()
+void MelodyPlayer::updateCurrentNoteFrameDur()
 {
     currentNoteFrameDuration =
         melody[noteIndex].getQuarterNoteDuration() * quarterNoteFrameDur;

@@ -8,11 +8,11 @@
 #define DEBUG 1
 
 
-class Melody
+class MelodyPlayer
 {
 public:
-    Melody();
-    ~Melody();
+    MelodyPlayer();
+    ~MelodyPlayer();
 
     void prepare(int samplerate);
     // returns true if the melodyChanged
@@ -22,7 +22,7 @@ public:
     // setters and getters
     Note getCurrentNote();
 
-    bool addNote(Note);
+    bool addNote(Note note);
 
     void logMelody();
 

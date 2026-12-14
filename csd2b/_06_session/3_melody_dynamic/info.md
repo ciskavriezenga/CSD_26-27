@@ -8,46 +8,19 @@
 _**Note**: singleton pattern not implemented, out of scope._  
 
 
-```plantuml
-@startuml
-!theme plain
-skinparam linetype ortho
-skinparam roundcorner 8
-skinparam shadowing false
-hide empty members
-hide circle
-
-
-class MelodyGenerator
-class MelodyPlayer
-class "   Note   "
-
-MelodyGenerator -> "   Note   "
-MelodyPlayer -> [*] "   Note   "
-@enduml
-```
-
-
-```mermaid 
-%%{init: {'flowchart': {'curve': 'stepAfter'}}}%%
-flowchart LR
-    MelodyGenerator[<b>MelodyGenerator</b>]
-    MelodyPlayer[<b>MelodyPlayer</b>]
-    Note["    <b>Note</b>    "]
-
-    MelodyGenerator --> |*| Note
-    MelodyPlayer -->|*| Note
-```
-
-``` mermaid
+```mermaid
 %%{init: {'class': {'hideEmptyMembersBox': true}}}%%
 classDiagram
-    direction LR
-    class MelodyGenerator
-    class MelodyPlayer
-    class Note["   Note   "]
+direction LR
+class MelodyGenerator{
+    +generateMelody(numNotes:int) Note&#42
+}
+class MelodyPlayer {
+    +setMelody(melody:Note*, numNotes:int) void
+    -notes: Note&#42
+}
+class Note["   Note   "]
 
-    MelodyGenerator --> "*" Note
-    MelodyPlayer --> "*" Note
- 
+    MelodyGenerator ..> Note
+    MelodyPlayer --o Note
 ```

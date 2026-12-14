@@ -25,12 +25,12 @@ MelodyGenerator::MelodyGenerator() {
 MelodyGenerator::~MelodyGenerator() {}
 
 
-void MelodyGenerator::generateMelody(Melody &melody, int numNotes)
+void MelodyGenerator::generateMelody(MelodyPlayer &melodyPlayer, int numNotes)
 {
     std::cout << "MelodyGenerator::generateMelody - generating melody" << std::endl;
     for (int i = 0; i < numNotes; i++) {
         Note nextNote = getNextNote();
-        if(!melody.addNote(nextNote)) {
+        if(!melodyPlayer.addNote(nextNote)) {
             // Melody is full, break forloop
             break;
         }

@@ -13,7 +13,6 @@ MelodyPlayer::~MelodyPlayer()
 void MelodyPlayer::prepare(int samplerate)
 {
     quarterNoteFrameDur = 60.0f / bpm * samplerate;
-    updateCurrentNoteFrameDur();
 }
 
 
@@ -23,6 +22,7 @@ void MelodyPlayer::setMelody(Note* melody, int numNotes)
     << numNotes << std::endl;
     this->melody = melody;
     this->numNotes = numNotes;
+    updateCurrentNoteFrameDur();
 }
 
 
@@ -76,6 +76,9 @@ void MelodyPlayer::logMelody()
 
 void MelodyPlayer::updateCurrentNoteFrameDur()
 {
-    currentNoteFrameDuration =
-        melody[noteIndex].getQuarterNoteDuration() * quarterNoteFrameDur;
+    if (numNotes > 0)
+    {
+        currentNoteFrameDuration =
+           melody[noteIndex].getQuarterNoteDuration() * quarterNoteFrameDur;
+    }
 }

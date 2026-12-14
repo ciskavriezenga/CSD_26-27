@@ -33,7 +33,7 @@ private:
     // Cmaj7 -  arpeggio, fixed for now, for the sake of the example
     Note* melody = nullptr;
 
-    int currentNoteFrameDuration;
+    int currentNoteFrameDuration = 0;
 
     // using a constant value 120 for now, can be made adaptable
     const float bpm = 120.0f;

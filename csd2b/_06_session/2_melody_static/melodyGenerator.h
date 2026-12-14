@@ -5,7 +5,7 @@
 #ifndef MELODY_GENERATOR_H
 #define MELODY_GENERATOR_H
 #include "note.h"
-#include "melody.h"
+#include "melodyPlayer.h"
 
 
 class MelodyGenerator {
@@ -13,7 +13,7 @@ public:
     MelodyGenerator();
     ~MelodyGenerator();
 
-    void generateMelody(Melody &melody, int numNotes);
+    void generateMelody(MelodyPlayer &melodyPlayer, int numNotes);
 
 private:
     Note getNextNote();
