@@ -1,5 +1,5 @@
-#ifndef MELODY_H
-#define MELODY_H
+#ifndef MELODY_PLAYER_H
+#define MELODY_PLAYER_H
 
 #include <iostream>
 #include "note.h"

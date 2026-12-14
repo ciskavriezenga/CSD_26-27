@@ -1,4 +1,4 @@
-# Melody example 2 - dynamic
+# Melody example - dynamic
 
 **Example** 
 - melody is a dynamic array of Note objects
@@ -22,5 +22,5 @@ class MelodyPlayer {
 class Note["   Note   "]
 
     MelodyGenerator ..> Note
-    MelodyPlayer --o Note
+    MelodyPlayer --o Note: 1..* 
 ```

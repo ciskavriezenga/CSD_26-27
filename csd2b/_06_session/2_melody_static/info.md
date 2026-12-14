@@ -1,4 +1,4 @@
-# Melody example 2 - static
+# Melody example - static
 
 **Example**
 - MelodyPlayer's melody can be constructed by calling the `addNote(Note)` method. This method adds the passed Note object to the melody array. 
@@ -22,5 +22,5 @@ classDiagram
     class Note["   Note   "]
 
     MelodyGenerator ..> Note
-    MelodyPlayer --* Note
+    MelodyPlayer --* Note: 1..*
 ```

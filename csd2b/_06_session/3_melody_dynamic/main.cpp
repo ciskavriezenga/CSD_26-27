@@ -10,7 +10,6 @@ int main()
     int samplerate = 4;
     melodyPlayer.prepare(samplerate);
 
-    std::cout << "\nafter prepare" << std::endl;
     int numNotes = 12;
     Note* melody = melodyGenerator.generateMelody(numNotes);
 

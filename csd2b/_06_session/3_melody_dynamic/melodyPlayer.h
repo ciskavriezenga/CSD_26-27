@@ -1,5 +1,5 @@
-#ifndef MELODY_H
-#define MELODY_H
+#ifndef MELODY_PLAYER_H
+#define MELODY_PLAYER_H
 
 #include <iostream>
 #include "note.h"
@@ -30,7 +30,7 @@ public:
 private:
     void updateCurrentNoteFrameDur();
 
-    // Cmaj7 -  arpeggio, fixed for now, for the sake of the example
+    // MelodyPlayer uses a dynamic Note array
     Note* melody = nullptr;
 
     int currentNoteFrameDuration = 0;
