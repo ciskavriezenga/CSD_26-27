@@ -40,6 +40,7 @@ flowchart LR
 ```
 
 ``` mermaid
+%%{init: {'class': {'hideEmptyMembersBox': true}}}%%
 classDiagram
     direction LR
     class MelodyGenerator
