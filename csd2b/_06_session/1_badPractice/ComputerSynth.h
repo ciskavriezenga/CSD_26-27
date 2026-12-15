@@ -42,6 +42,7 @@ public:
 private:
   float a = 0;
   float a_2 {0.0};
+
   float sample;
   float frek {430};
   float thing;

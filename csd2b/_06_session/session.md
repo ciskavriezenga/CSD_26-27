@@ -13,6 +13,11 @@
   Samen / in duo's / individueel bekijken wat is er 'bad' in de voorbeelden? 
 
 
+* ### Melody 
+  * statische
+  * dynamische met dynamische array met statische Note objecten 
+  * dynamische Melody class
+
 * ### Trouble shooting?
   'Projecthulp'?
 

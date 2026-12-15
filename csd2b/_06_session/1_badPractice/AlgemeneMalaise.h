@@ -37,6 +37,7 @@ void Melody::setbeatsPermin(int bPm)
 }
 
 void CustomCallback::process(AudioBuffer buffer) {
+  // process buffer
   for (int i = 0; i < buffer.numFrames; ++i) {
     // Get sample and tick based on the synth type
     if (chosenSynthType == FM_SYNTH) {
@@ -51,6 +52,7 @@ void CustomCallback::process(AudioBuffer buffer) {
       if (chosenSynthType == FM_SYNTH) {
         updatePitch(melody, myFMSynth);
       } else if (chosenSynthType == ADDITIVE_SYNTH) {
+        // synth is passed by reference
         updatePitch(melody, myAdditiveSynth);
       }
       frameIndex = 0;
@@ -62,6 +64,39 @@ void CustomCallback::process(AudioBuffer buffer) {
   }
 }
 
+// Function above is 'okay' for csd2b, however,
+// a Synth base class pointer does make it more readable!
+// See two snippets below
+
+void CustomCallback::prepare(...)
+{
+    // other prepare code here
+    if (chosenSynthType == FM_SYNTH) {
+        synth = &myFMSynth;
+    } else {
+        synth = &myAdditiveSynth;
+    }
+
+}
+
+void CustomCallback::process(AudioBuffer buffer) {
+    // process buffer
+    for (int i = 0; i < buffer.numFrames; ++i) {
+        // Get sample and tick based on the synth type
+        buffer.outputChannels[0][i] = synth->getSample();
+        synth->tick();
+    }
+    if(frameIndex >= noteDelayFactor * samplerate) {
+        // synth is passed by reference
+        updatePitch(melody, synth);
+    }   else {
+        // Increment the frame index.
+        frameIndex++;
+    }
+}
+
+
+
 void Square::tick() {
   phase += frequency / samplerate;
   sampletje = sin(M_PI * 2 * phase);
@@ -71,6 +106,7 @@ void Square::tick() {
     sample = -1;
   }
 }
+
 
 bool boolswitcher(bool recordSwitch){
     if(recordSwitch){
