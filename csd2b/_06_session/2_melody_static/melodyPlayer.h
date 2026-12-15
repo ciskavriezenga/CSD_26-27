@@ -29,7 +29,6 @@ public:
 private:
     void updateCurrentNoteFrameDur();
 
-    // Cmaj7 -  arpeggio, fixed for now, for the sake of the example
     Note melody[NUM_NOTES];
 
     int currentNoteFrameDuration;

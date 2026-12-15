@@ -4,7 +4,6 @@
 #include <iostream>
 #include "note.h"
 
-#define NUM_NOTES 1000
 #define DEBUG 1
 
 // TODO - come up with better class name

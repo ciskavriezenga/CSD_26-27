@@ -55,6 +55,7 @@ bool MelodyPlayer::addNote(Note note)
         return false;
     }
     melody[numNotes++] = note;
+
     return true;
 }
 

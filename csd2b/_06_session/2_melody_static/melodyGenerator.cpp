@@ -39,7 +39,7 @@ void MelodyGenerator::generateMelody(MelodyPlayer &melodyPlayer, int numNotes)
 
 Note MelodyGenerator::getNextNote()
 {
-    // random midi note
+    // random midi note value
     int lowMidiNote = 52;
     int highMidiNote = 76;
     int randomRange = RAND_MAX / (highMidiNote - lowMidiNote);

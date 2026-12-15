@@ -49,12 +49,13 @@ bool MelodyPlayer::tick()
  */
 Note MelodyPlayer::getCurrentNote()
 {
+    // NOTE - no check if melody exists, bad practice!!
     return melody->getCurrentNote();
 }
 
-
 void MelodyPlayer::logMelody()
 {
+    // NOTE - no check if melody exists, bad practice!!
     melody->logMelody();
 }
 

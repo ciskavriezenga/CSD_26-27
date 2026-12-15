@@ -84,7 +84,6 @@ class WideStereoSynth : Synth {
   void setFrequency() override;
   void calculate() override;
   void setDelay() override;
-
 };
 
 

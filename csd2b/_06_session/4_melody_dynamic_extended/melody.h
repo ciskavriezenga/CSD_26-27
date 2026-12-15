@@ -12,7 +12,6 @@ public:
     Melody(int numNotes);
     ~Melody();
 
-    // setters and getters
     Note getCurrentNote();
     Note moveToNextNote();
 

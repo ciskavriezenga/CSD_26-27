@@ -1,8 +1,8 @@
 # Melody example - static
 
 **Example**
-- MelodyPlayer's melody can be constructed by calling the `addNote(Note)` method. This method adds the passed Note object to the melody array. 
-- MelodyGenerator contains the method `    void generateMelody(MelodyPlayer &melodyPlayer, int numNotes)`. A MelodyPlayer object is be passed by reference, enabling the MelodyGenerator to add notes to the melody in MelodyPlayer.  
+- MelodyPlayer's melody can be constructed by calling the `addNote(Note)` (append - TODO rename all) method. This method adds the passed Note object to the melody array. 
+- MelodyGenerator contains the method `    void generateMelody(MelodyPlayer &melodyPlayer, int numNotes)`. A MelodyPlayer object is passed by reference, enabling the MelodyGenerator to add notes to the melody in MelodyPlayer.  
 
 
 _**Note**: singleton pattern not implemented, out of scope._  

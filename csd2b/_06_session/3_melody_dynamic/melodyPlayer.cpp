@@ -35,7 +35,7 @@ bool MelodyPlayer::tick()
         // fetch a new note
         noteIndex++;
         // wrap note index back to the beginning if it exceeds the melody array
-        if (noteIndex >= NUM_NOTES)
+        if (noteIndex >= numNotes)
         {
             noteIndex = 0;
         }
